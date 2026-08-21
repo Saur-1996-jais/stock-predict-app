@@ -1,5 +1,6 @@
 import React from 'react'
 import Button from './Button'
+
 const Main = () => {
   return (
     <>
@@ -8,7 +9,6 @@ const Main = () => {
                 <h1 className="text-light">Stock Prediction Portal</h1>
                 <p className="text-light lead">This stock prediction application leverages machine learning techniques, specifically Keras and Long Short-Term Memory (LSTM) models, integrated with the Django framework. It forecasts future stock prices by analyzing 100-day and 200-day moving averages, which are widely used technical indicators for identifying market trends and supporting stock trading and investment decisions.</p>
                 <Button text="Login" class="btn-outline-info"/>
-
             </div>
         </div>
     </>
