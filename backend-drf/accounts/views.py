@@ -1,9 +1,11 @@
 from django.shortcuts import render
-from rest_framework.permissions import AllowAny
-
+from rest_framework.permissions import AllowAny, IsAuthenticated
+from rest_framework.views import APIView
 from .serializers import UserSerializer
 from rest_framework import generics
 from django.contrib.auth.models import User
+from rest_framework.response import Response
+
 
 class RegisterView(generics.CreateAPIView):
     queryset = User.objects.all()
@@ -12,3 +14,11 @@ class RegisterView(generics.CreateAPIView):
 
 
 
+class ProtectedView(APIView):
+    permission_classes = [IsAuthenticated]
+
+    def get(selfself, request):
+        response = {
+            'status': 'Request was permitted'
+        }
+        return Response(response)
