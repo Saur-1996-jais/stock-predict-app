@@ -11,3 +11,4 @@ urlpatterns = [
     path('protected-view/', UserViews.ProtectedView.as_view()),
 
 ]
+# this is for testing
